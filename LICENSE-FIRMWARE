@@ -1,0 +1,19 @@
+N2K0183 Binary Firmware License
+Copyright (c) 2025 Luis Sá
+
+The binary files provided with the N2K0183 project are proprietary and 
+included for convenience only. You may:
+
+- Use the binary files with N2K0183 hardware
+- Distribute unchanged binary files with N2K0183 hardware
+
+You may NOT:
+- Reverse engineer, decompile, or disassemble the binaries
+- Modify, adapt, or create derivative works from the binaries
+- Remove any proprietary notices from the binaries
+- Use the binaries with non-N2K0183 hardware without permission
+
+No license is granted to the source code of this software. The source code
+remains proprietary and confidential.
+
+THE BINARY FILES ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
